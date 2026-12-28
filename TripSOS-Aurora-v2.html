@@ -1,0 +1,114 @@
+<!doctype html><html lang=ko><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>TripSOS | 꼬인 여행 계획, 풀어드립니다</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f1;color:#152e32;font:16px Arial,'Malgun Gothic',sans-serif;letter-spacing:-.4px}main{max-width:910px;margin:auto;padding:22px 30px}header,section,.bar,article,.entry{display:flex;align-items:center;gap:12px}header{justify-content:space-between}strong{font:bold 26px Arial;letter-spacing:-1.5px}b{color:#e45035}small{font-size:14px;color:#516665}button,input{font:inherit;color:inherit;border:1px solid #cbd5d1;border-radius:10px;background:white;padding:10px;min-width:0}button{cursor:pointer;font-weight:bold}button:hover{border-color:#116f65}header button{font-size:14px;padding:7px 12px}h1{font-size:26px;letter-spacing:-1px;margin:18px 0 12px}section button{flex:1;padding:13px 0}button.on{background:#183c3d;color:white;border-color:#183c3d}.bar{margin:14px 0;justify-content:space-between;background:#daeee5;border-radius:12px;padding:13px 17px;flex-wrap:wrap;color:#135b4e;font-weight:bold}.bar button,.go{background:#106958;color:white;border:none;padding:10px 17px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}aside{border:1px solid #d6dfdb;background:white;border-radius:16px;padding:16px 18px}aside:last-child{border:2px solid #218573;padding:15px 17px}h3{font-size:17px;margin:0 0 6px;display:flex;justify-content:space-between}article{min-height:49px;border-top:1px solid #edf0ed;gap:10px}time{font:bold 15px Arial;color:#617270}article span{flex:1;font-weight:600}em{font: bold 13px Arial;background:#edf1ef;padding:4px 8px;border-radius:7px;white-space:nowrap}.new{color:#00715b}.new em{background:#def4e8}.old{color:#bd432d}.old em{background:#fff0eb}footer{margin-top:12px;font-size:13px;color:#586966}dialog{border:none;border-radius:16px;width:min(520px,96vw);color:#193837}dialog::backdrop{background:#152e3280}.entry{margin:12px 0}.entry input[type=text]{flex:1;width:100px}.entry label{white-space:nowrap}p{line-height:1.55}#msg{color:#aa3823}button:disabled{opacity:.55;cursor:default}@media(max-width:680px){main{padding:15px}.grid{grid-template-columns:1fr}h1{font-size:22px}section{gap:5px}section button{font-size:14px}header small{display:none}.bar{font-size:15px}article{font-size:15px}.entry{gap:5px}.entry input{padding:6px}}
+
+body{background:radial-gradient(ellipse at 95% 30%,#e2eeff,transparent 58%),linear-gradient(125deg,#f4efff,#f8faff);min-height:100vh;color:#202344;font-family:Arial,"Malgun Gothic",sans-serif}
+main{max-width:990px;padding:18px 30px}
+header{margin-bottom:16px}strong{display:flex;align-items:center;gap:0;color:#191942;font-size:27px}b{color:#7046ee}
+header small{margin-right:auto;padding-left:14px;border-left:1px solid #cccbe3;color:#575876}
+button{border-color:#deddf1;transition:box-shadow .15s,transform .15s}
+button:hover{border-color:#9072f5;transform:translateY(-1px);box-shadow:0 4px 12px #4434a41c}
+.hero{position:relative;isolation:isolate;border-radius:22px;overflow:hidden;padding:24px;background:linear-gradient(114deg,#4732bf,#7752eb 48%,#4e90fa);box-shadow:0 9px 25px #4e3cc01a}
+.hero>svg{position:absolute;right:0;bottom:0;height:100%;z-index:-1}
+h1{margin:0 0 21px;color:white;letter-spacing:-1.2px;font-size:27px}
+section button{display:flex;gap:9px;align-items:center;justify-content:center;background:#30257566;border:1px solid #ffffff59;color:white;backdrop-filter:blur(9px);border-radius:13px}
+section button.on{background:white;color:#5531cc;border-color:white;box-shadow:0 3px 12px #23186820}
+section button:hover{border-color:white}
+.bar{background:none;padding:0 3px;margin:20px 0;font-size:17px;color:#373369}
+.bar div{display:flex;gap:9px;align-items:center}
+.bar svg{color:#7750ed;flex:none}
+.bar button,.go{background:linear-gradient(112deg,#7437df,#395de7);box-shadow:0 5px 14px #5833cd26;border-radius:12px}
+.grid{gap:18px}
+aside,aside:last-child{border:1px solid #e5e4f4;box-shadow:0 7px 22px #3e388409;padding:16px 19px;border-radius:20px;min-width:0}
+aside:last-child{background:linear-gradient(white,white) padding-box,linear-gradient(125deg,#9958ff,#5485ff) border-box;border:2px solid transparent;padding:15px 18px}
+h3{align-items:center;min-height:26px;font-size:18px;margin-bottom:11px}
+aside:last-child h3,aside:last-child small{color:#6139d6}
+article{min-height:48px;border-color:#efeff8;gap:12px}
+article span{overflow-wrap:anywhere}
+time{color:#646889}
+article:before{content:'';width:7px;height:7px;background:#cbcee4;border-radius:50%;flex:none}
+.new,.old{border:none;padding:0 10px;margin:0 -10px;border-radius:10px}
+.old{color:#b63156;background:#fff4f6}.old em,.old:before{background:#ffdce6}.old:before{background:#f66e8d}
+.new{color:#5731c4;background:linear-gradient(100deg,#efeaff,#edf4ff)}.new em{background:#e0d8ff}.new:before{background:#7f51ed}
+em{background:#f1f2fa;color:inherit}
+footer{color:#656684;text-align:center;margin-top:16px}
+dialog{color:#27294c;padding:24px}dialog::backdrop{background:#20174866;backdrop-filter:blur(4px)}input{accent-color:#7046ee;border-color:#dadbee}
+@media(max-width:680px){main{padding:14px}header{gap:5px}strong{font-size:23px}header button{padding:7px 9px}.hero{padding:18px 11px 12px}.hero>svg{opacity:.5;right:-75px}h1{font-size:21px;margin:0 0 20px 4px}section button{flex-direction:column;font-size:13px;gap:6px}.bar{font-size:14px;margin:14px 0}.bar button{width:100%}.grid{gap:12px}dialog{padding:14px}.entry input[type=time]{width:114px}footer{font-size:11px}}
+
+[hidden]{display:none!important}
+.done .hero{padding:29px 26px}
+.done h1{margin:0 0 10px;display:flex;gap:10px;align-items:center}
+.done h1:before{content:'✓';background:white;color:#593bca;border-radius:50%;font: bold 21px/32px Arial;width:32px;text-align:center}
+#benefit{color:white;font-weight:600;max-width:60%;line-height:1.55}
+.route{margin-top:18px}
+.route article{min-height:62px;position:relative;padding-left:12px;gap:18px}
+.route article:before{width:10px;height:10px;box-shadow:0 0 0 4px #f1eeff}
+.route article:not(:last-child):after{content:'';position:absolute;width:2px;background:#ded9fb;height:calc(100% - 20px);top:calc(50% + 10px);left:16px}
+.route .new{margin:0;padding-right:12px}
+.route .new:before{box-shadow:0 0 0 4px #ded4ff}
+.route h3 small{background:#f1ecff;padding:5px 10px;border-radius:9px}
+.route a{background:linear-gradient(105deg,#723ee7,#405fec);color:white;border-radius:10px;font-size:14px;text-decoration:none;padding:10px 16px;font-weight:bold}
+.route a:hover{background:#4e36b6}
+.actions{display:flex;gap:10px;justify-content:flex-end;margin-top:16px}
+.actions button{font-size:15px;padding:11px 17px}
+@media(max-width:680px){.done .hero{padding:18px 12px}.done h1{font-size:19px}.done .hero>svg{opacity:.2}#benefit{max-width:none;font-size:14px}.route article{gap:8px;flex-wrap:wrap;padding:10px 0 10px 12px}.route a{width:calc(100% - 18px);margin-left:18px;text-align:center}.route .new{padding-right:6px}.actions button{padding:10px 6px;font-size:14px;flex:1}.route h3{font-size:16px}}
+</style>
+<main><header><strong>Trip<b>SOS</b></strong><small>도쿄 여행  ·  하루 일정 시뮬레이션</small><div><button onclick="edit()">일정 편집</button> <button onclick="resetDay()">초기화</button></div></header>
+<div class="hero"><svg viewBox="0 0 420 160" aria-hidden="true">
+<circle cx="346" cy="60" r="41" fill="#ffdbac"/>
+<path fill="#c1c9ff" d="M40 160L250 35 294 62 318 48 420 110V160"/>
+<path fill="#fff" d="M193 69L250 35 294 62 264 54 251 60 240 50Z"/>
+<path fill="#889af6" d="M50 160L158 84 224 103 347 60 420 96V160"/>
+<path fill="#5561d8" d="M67 160L202 110 289 122 420 56V160"/>
+<path fill="none" stroke="#fff" stroke-width="1.8" stroke-dasharray="4 5" d="M10 75Q90 22 113 44C139 75 64 71 103 42Q122 28 164 33"/>
+<path fill="white" transform="translate(178 32) rotate(-14)" d="M-15 2L-19 -6H-14L-9 -2H0L-9 -16H-3L8 -3Q29 -4 20 2L8 4 -3 17H-9L0 4Z"/>
+</svg><h1>여행 중 어떤 일이 생겼나요?</h1><div id="benefit" hidden></div>
+<section id="choices"></section></div><div id="results" aria-live="polite"></div><footer>시연용 샘플 데이터 · 실제 날씨, 대기 시간, 교통 상황은 반영하지 않습니다.</footer></main>
+<dialog id="dlg"><form id="form"><h3>하루 일정 편집</h3><p>시간과 장소를 입력하세요. 고정한 일정은 변경되지 않아요.</p><div id="rows"></div><small>샘플은 점심 식사 → 야외 산책 → 휴식 → 예약 순서입니다. 대체 일정에는 이동을 포함해 60분을 잡습니다.</small><p id="msg"></p><button type="button" onclick="dlg.close()">취소</button> <button class="go">일정 저장</button></form></dialog>
+<script>
+const base=[['12:00','돈카츠 맛집',false],['13:00','공원 산책',false],['14:30','카페 휴식',false],['16:00','시부야 스카이',true]]
+const cases=[['대기 90분','근처 우동집','대기 90분','대기 10분','예상 대기 80분 단축'],['갑작스러운 비','실내 미술관','야외','실내','야외 산책을 실내 관람으로 변경'],['체력 방전','근처 북카페','도보','휴식','걷는 대신 앉아서 휴식']]
+let day,mode=0,applied=false
+const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const mins=s=>Number(s.slice(0,2))*60+Number(s.slice(3))
+function resetDay(){day=structuredClone(base);mode=0;applied=false;render()}
+function selectCase(i){mode=i;applied=false;render()}
+function icon(i){return '<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'+['<circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/>','<path d="M5 14a4 4 0 0 1 1-8 6 6 0 0 1 11 2 4 4 0 0 1 1 7M9 13l-2 6m7-6-3 9m7-4-1 3"/>','<rect x="2" y="6" width="17" height="12" rx="3"/><path d="M22 10v4M6 10v4"/>','<path d="M10 3Q11 11 19 12Q11 13 10 21Q9 13 1 12Q9 11 10 3ZM19 2v6M16 5h6"/>'][i]+'</svg>'}
+let previous
+function render(){
+document.body.classList.toggle('done',applied)
+choices.hidden=applied
+benefit.hidden=!applied
+document.querySelector('h1').textContent=applied?'여행 일정이 변경됐어요!':'여행 중 어떤 일이 생겼나요?'
+if(applied){showRoute();return}
+
+choices.innerHTML=cases.map((c,i)=>'<button aria-pressed="'+(i===mode)+'" class="'+(i===mode?'on':'')+'" onclick="selectCase('+i+')">'+icon(i)+c[0]+'</button>').join('')
+let c=cases[mode],k=mode?1:0,same=day[k][1]===c[1],can=!same&&!day[k][2]&&mins(day[k+1][0])-mins(day[k][0])>=60,keep=day.filter(r=>r[2]).map(r=>r[0]).join(', ')
+let status=can?c[4]:same?"이미 반영된 일정이에요. 다른 상황을 선택해 주세요.":day[k][2]?'고정된 일정이라 변경할 수 없어요.':'다음 일정까지 60분 미만이라 대체 일정이 맞지 않아요.'
+let panel=after=>'<aside><h3>'+(after?(applied?'적용된 일정':'추천 플랜 B'):'기존 일정')+'<small>'+(after&&can?'1곳 변경':'')+'</small></h3>'+day.map(([t,n,f],i)=>{let change=i===k&&can,tag=f?'고정':change?c[after?3:2]:'',name=after&&change?c[1]:n;return '<article class="'+(change?(after?'new':'old'):'')+'"><time>'+t+'</time><span>'+esc(name)+'</span>'+(tag?'<em>'+tag+'</em>':'')+'</article>'}).join('')+'</aside>'
+results.innerHTML='<div class="bar"><div>'+icon(3)+status+(can&&keep?' · '+keep+' 고정 일정 유지':'')+'</div>'+(can?'<button onclick="applyPlan()">'+(applied?'적용 취소':'플랜 B 적용 →')+'</button>':'<button onclick="edit()">일정 편집</button>')+'</div><div class="grid">'+panel(false)+panel(true)+'</div>'
+}
+function applyPlan(){
+ const k=mode?1:0
+ previous=structuredClone(day)
+ day[k][1]=cases[mode][1]
+ applied=true
+ render()
+ window.scrollTo(0,0)
+}
+function undo(){
+ day=previous
+ selectCase(mode)
+}
+function showRoute(){
+ const k=mode?1:0, c=cases[mode]
+ const locks=day.filter(r=>r[2]).map(r=>r[0]).join(', ')
+ benefit.textContent=c[4]+(locks?' · '+locks+' 고정 일정 유지':'')
+ const url='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(['渋谷 うどん','渋谷 美術館','渋谷 ブックカフェ'][mode])
+ const rowsHtml=day.map(([t,n,f],i)=>`<article class="${i===k?'new':''}"><time>${t}</time><span>${esc(n)}</span>${f?'<em>고정</em>':i===k?'<em>변경 · '+c[3]+'</em><a href="'+url+'" target="_blank" rel="noopener noreferrer">구글 지도에서 검색 ↗</a>':''}</article>`).join('')
+ results.innerHTML='<aside class="route"><h3>오늘의 확정 일정<small>플랜 B 적용 완료</small></h3>'+rowsHtml+'</aside><div class="actions"><button onclick="undo()">이전 일정으로 되돌리기</button><button class="go" onclick="selectCase(mode)">다른 상황 선택</button></div>'
+}
+function edit(){msg.textContent='';rows.innerHTML=day.map(([t,n,f],i)=>'<div class="entry"><input aria-label="시간 '+i+'" type=time required value="'+t+'"><input aria-label="장소 '+i+'" type=text required maxlength=25 value="'+esc(n)+'"><label><input type=checkbox '+(f?'checked':'')+'>고정</label></div>').join('');dlg.showModal()}
+form.onsubmit=e=>{e.preventDefault();let d=[...rows.children].map(r=>{let [t,n,f]=r.querySelectorAll('input');return [t.value,n.value.trim(),f.checked]});if(d.some((r,i)=>!r[1]||i&&r[0]<=d[i-1][0])){msg.textContent='장소를 입력하고 시간을 이른 순서로 정렬해 주세요.';return}day=d;applied=false;dlg.close();render()}
+resetDay()
+</script></html>
